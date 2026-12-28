@@ -11,4 +11,4 @@ Open it once with Wi-Fi on. After that it also works with Wi-Fi off, in the same
 - An adult must measure the wood around the CO2 hole on every real car before launch. If any spot is under 3 mm, do not launch it, whatever the app says.
 - Use team names or numbers, never a student's name. Work stays in the browser and is not sent anywhere.
 
-This repository holds the built app only. It uses three.js (MIT License, https://threejs.org).
+This repository holds the built app only. It uses three.js (MIT License, https://threejs.org), the Archivo typeface (SIL Open Font License) and a few Tabler icons (MIT License).

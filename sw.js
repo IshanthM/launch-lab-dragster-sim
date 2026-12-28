@@ -1,5 +1,5 @@
-const NAME = 'launch-lab-2d02ae9334ba';
-const FILES = ["./","./assets/index-Bi4NlVOb.js","./assets/index-D4091St-.css","./assets/worker-BtzxP4ew.js","./index.html"];
+const NAME = 'launch-lab-ea90453b6cd5';
+const FILES = ["./","./assets/archivo-latin-ext-wdth-normal-DoIm6L5f.woff2","./assets/archivo-latin-wdth-normal-BiZWqQLQ.woff2","./assets/index-BoHzDO9W.css","./assets/index-DHn3eHtl.js","./assets/worker-BtzxP4ew.js","./index.html"];
 self.addEventListener('install', (e) => {
   // 'reload' skips the browser's own cache, so an update never mixes old and new files.
   e.waitUntil(caches.open(NAME).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
